@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JS Test Page</title>
+</head>
+<body>
+<h2>Test Shortcut JS Automation</h2>
+
+<label for="userInput">Type something:</label><br>
+<input type="text" id="userInput" placeholder="Write here"><br><br>
+
+<button id="myButton">Click Me!</button>
+
+<p id="output"></p>
+
+<script>
+document.getElementById("myButton").addEventListener("click", function() {
+    let inputText = document.getElementById("userInput").value;
+    document.getElementById("output").innerText = "You typed: " + inputText;
+});
+</script>
+
+</body>
+</html>
